@@ -8078,7 +8078,30 @@
 #grp-opd .dt{--tn:#efe6fb;--tb:#cdb9ee}
 #grp-wards .dt{--tn:#e3effd;--tb:#b5d0f2}
 
-</style>
+
+    /* ===== نداء التبرع بالدم (مؤقت) ===== */
+    #bdPop{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(40,8,14,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+    #bdPop.on{display:flex}
+    #bdPop .bd-box{position:relative;width:100%;max-width:400px;max-height:92vh;overflow:auto;background:linear-gradient(180deg,#fff 0%,#fff3f3 100%);border-radius:26px;padding:22px 20px 16px;text-align:center;color:#4a1218;box-shadow:0 24px 60px rgba(120,10,25,.45);border:1.5px solid #f3c1c6;animation:bdIn .35s ease-out}
+    #bdPop .bd-box::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;border-radius:26px 26px 0 0;background:linear-gradient(90deg,#b3121f,#e5384a,#b3121f)}
+    @keyframes bdIn{from{transform:translateY(14px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+    #bdPop .bd-drop{width:64px;height:64px;margin:4px auto 8px;border-radius:50%;background:linear-gradient(160deg,#c8192b,#e5384a);display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px rgba(200,25,43,.4)}
+    #bdPop .bd-drop svg{width:34px;height:34px}
+    #bdPop h2{margin:0 0 10px;font-size:21px;line-height:1.5;color:#a50f1d}
+    #bdPop .bd-chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 12px}
+    #bdPop .bd-chip{display:inline-flex;align-items:center;gap:6px;border-radius:14px;padding:7px 14px;font-weight:900;font-size:15px;background:#fff;border:1.5px solid #e9aab0;color:#a50f1d}
+    #bdPop .bd-chip.big{font-size:22px;background:#c8192b;color:#fff;border-color:#c8192b;direction:ltr}
+    #bdPop p{margin:0 0 10px;line-height:1.95;font-size:14.5px}
+    #bdPop .bd-note{font-size:13px;font-weight:700;color:#7a1f28;background:#fde8ea;border:1px dashed #e08a92;border-radius:12px;padding:7px 10px;margin:10px 0 12px}
+    #bdPop button.bd-yes{width:100%;border:0;border-radius:16px;background:linear-gradient(135deg,#b3121f,#e5384a);color:#fff;font:inherit;font-weight:900;font-size:16px;padding:13px;cursor:pointer;box-shadow:0 8px 18px rgba(200,25,43,.35)}
+    #bdPop .bd-nums{display:none;gap:8px;margin:0 0 10px}
+    #bdPop .bd-nums.on{display:grid}
+    #bdPop .bd-nums a{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;border:1.5px solid #e9aab0;background:#fff;color:#4a1218;border-radius:14px;padding:10px 14px;font-weight:800;font-size:14px}
+    #bdPop .bd-nums a b{font-size:20px;color:#a50f1d;direction:ltr}
+    #bdPop .bd-nums a small{display:block;font-weight:600;font-size:11px;color:#8c5a5f}
+    #bdPop button.bd-skip{width:100%;margin-top:8px;border:1.5px solid #e1b4b8;background:#fff;color:#7a2a31;border-radius:14px;font:inherit;font-weight:700;font-size:14px;padding:10px;cursor:pointer}
+    @media(prefers-reduced-motion:reduce){#bdPop .bd-box{animation:none}}
+  </style>
 </head>
   <body>
     <a class="skip-link" href="#directory">تجاوز إلى دليل الأقسام / Skip to directory</a>
@@ -12947,5 +12970,40 @@ function hide(){d.style.display='none';try{localStorage.setItem(K,'1');}catch(e)
 try{if(localStorage.getItem(K)||Date.now()>Date.parse('2026-12-21T00:00:00+04:00'))d.style.display='none';}catch(e){}
 var t=d.parentNode;t.addEventListener('click',hide);})();</script>
 <script>(function(){[].forEach.call(document.querySelectorAll('.rd-dot[data-until]'),function(t){if(Date.now()>Date.parse(t.getAttribute('data-until')))t.style.display='none';});})();</script>
+
+<div id="bdPop" role="dialog" aria-modal="true" aria-labelledby="bdT" hidden>
+  <div class="bd-box">
+    <div class="bd-drop" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5s6.5 6.9 6.5 12A6.5 6.5 0 0 1 5.5 14.5c0-5.1 6.5-12 6.5-12Z"/></svg></div>
+    <h2 id="bdT">نداء إنساني للموظفين 🩸</h2>
+    <div class="bd-chips"><span class="bd-chip big">O+</span><span class="bd-chip">⏰ حتى 1:30 ظهرًا</span></div>
+    <p>نحتاج اليوم إلى متبرعين بالدم من فصيلة <b>(O+ / أو موجب)</b> حتى الساعة <b>1:30 ظهرًا</b>. مبادرتك اليوم قد تُنقذ حياة؛ فمن يستطيع التبرع من زملائنا الموظفين له منا جزيل الشكر وعظيم الامتنان.</p>
+    <div class="bd-nums" id="bdNums"><a href="tel:25881340"><span>بنك الدم – الاستقبال<small lang="en" dir="ltr">Blood Bank · Reception</small></span><b>1340</b></a><a href="tel:25882032"><span>بنك الدم – المشرف<small lang="en" dir="ltr">Blood Bank · Supervisor</small></span><b>2032</b></a></div>
+    <button type="button" class="bd-yes" id="bdYes">🩸 مستعد للتبرع اليوم</button>
+    <p class="bd-note">🔒 خاص بالموظفين فقط، يرجى عدم النشر.</p>
+    <button type="button" class="bd-skip" id="bdSkip">متابعة إلى التطبيق</button>
+  </div>
+</div>
+<script>
+/* نافذة نداء التبرع بالدم: تظهر يوم 2026-12-09 فقط حتى 13:30 بتوقيت عُمان ثم تختفي نهائيًا */
+(function(){
+  var START=new Date('2026-12-09T00:00:00+04:00').getTime();
+  var END=new Date('2026-12-09T13:30:00+04:00').getTime();
+  var pop=document.getElementById('bdPop');
+  if(!pop)return;
+  var now=Date.now();
+  if(now<START||now>=END){pop.parentNode.removeChild(pop);return;}
+  var KEY='bdPop20261209',closed=false;
+  try{closed=sessionStorage.getItem(KEY)==='1';}catch(e){}
+  var yes=document.getElementById('bdYes'),skip=document.getElementById('bdSkip'),nums=document.getElementById('bdNums'),timer;
+  function close(){pop.classList.remove('on');pop.hidden=true;document.documentElement.style.overflow='';clearInterval(timer);try{sessionStorage.setItem(KEY,'1');}catch(e){}}
+  if(closed){pop.parentNode.removeChild(pop);return;}
+  pop.hidden=false;pop.classList.add('on');document.documentElement.style.overflow='hidden';
+  yes.addEventListener('click',function(){nums.classList.add('on');yes.style.display='none';});
+  skip.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('on'))close();});
+  timer=setInterval(function(){if(Date.now()>=END){close();}},20000);
+  setTimeout(function(){try{skip.focus();}catch(e){}},50);
+})();
+</script>
 </body>
 </html>

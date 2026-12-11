@@ -8101,6 +8101,56 @@
     #bdPop .bd-nums a small{display:block;font-weight:600;font-size:11px;color:#8c5a5f}
     #bdPop button.bd-skip{width:100%;margin-top:8px;border:1.5px solid #e1b4b8;background:#fff;color:#7a2a31;border-radius:14px;font:inherit;font-weight:700;font-size:14px;padding:10px;cursor:pointer}
     @media(prefers-reduced-motion:reduce){#bdPop .bd-box{animation:none}}
+  
+    /* ===== استراحة موظف ===== */
+    .t-brk{--acc:#c0577f;--wash:#fbe6ee}
+    @keyframes dotBlink{0%,100%{opacity:1}50%{opacity:.35}}
+    .rd-dot.rd-blink{animation:dotBlink 2.2s ease-in-out infinite}
+    @media(prefers-reduced-motion:reduce){.rd-dot.rd-blink{animation:none}}
+    @media(max-width:759px){.rd-grid>.rd-tile:nth-child(n+3){grid-column:span 2!important}}
+    .bk-wrap{padding-bottom:40px}
+    .bk-menu{display:grid;gap:12px}
+    .bk-m{display:flex;align-items:center;gap:14px;width:100%;text-align:start;background:var(--rd-card);border:1px solid var(--rd-line);border-radius:22px;padding:16px;font:inherit;color:var(--rd-ink);cursor:pointer;text-decoration:none}
+    .bk-m:active{transform:scale(.99)}
+    .bk-m .mi{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px}
+    .bk-m b{display:block;font-size:17px}.bk-m small{display:block;font-size:12.5px;color:var(--rd-mut);margin-top:2px;line-height:1.7}
+    .bk-m .go{margin-inline-start:auto;color:var(--rd-mut);font-size:20px}
+    .bk-m.m1 .mi{background:#e3f2f7}.bk-m.m2 .mi{background:#fbe6ee}.bk-m.m3 .mi{background:#fff3d6}
+    .bk-backs{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;border:1.5px solid #e1c9d3;background:#fff;color:#8a3b5c;border-radius:999px;padding:8px 16px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;text-decoration:none}
+    .bk-intro{margin:4px 2px 12px;font-size:13.5px;line-height:1.9;color:var(--rd-mut)}
+    .bk-card{background:var(--rd-card);border:1px solid var(--rd-line);border-radius:22px;padding:14px 16px 16px;margin:0 0 14px}
+    .bk-card h3{margin:0 0 2px;font-size:17px;display:flex;align-items:center;gap:8px}
+    .bk-card h3 small{font-weight:600;font-size:12px;color:var(--rd-mut)}
+    .bk-sub{margin:0 0 10px;font-size:12.5px;color:var(--rd-mut)}
+    .bk-seg{display:flex;gap:6px;justify-content:center;margin:0 0 10px}
+    .bk-seg button{border:1px solid #cfe3ea;background:#fff;color:#2c6577;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+    .bk-seg button[aria-pressed=true]{background:#e3f2f7;font-weight:800;border-color:#7fb8c9}
+    .bk-stage{height:200px;display:grid;place-items:center;position:relative}
+    .bk-orb{width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#bfe6ef,#7fc0d4);box-shadow:0 0 0 10px #e3f2f7,0 0 0 22px #f0f8fb;transform:scale(1);transition:transform 4s ease-in-out}
+    .bk-lbl{position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:17px;color:#1f5566;pointer-events:none;text-align:center}
+    .bk-lbl small{display:block;font-weight:600;font-size:12px;color:#4d8091}
+    .bk-time{text-align:center;font-size:13px;color:var(--rd-mut);margin:2px 0 10px;min-height:20px}
+    .bk-btn{display:block;width:100%;border:0;border-radius:15px;background:#2f86a0;color:#fff;font:inherit;font-weight:800;font-size:15px;padding:12px;cursor:pointer}
+    .bk-btn.alt{background:#fff;color:#2c6577;border:1.5px solid #bcd9e6}
+    @media(prefers-reduced-motion:reduce){.bk-orb{transition:none}}
+    .bk-bar{display:flex;justify-content:space-between;align-items:center;margin:0 0 10px;font-size:13px;color:var(--rd-mut)}
+    .bk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 10px}
+    .bk-c{aspect-ratio:1;border:0;border-radius:16px;background:#f0e3e9;font-size:28px;cursor:pointer;display:grid;place-items:center;color:transparent;transition:background .2s}
+    .bk-c.up{background:#fff;color:inherit;box-shadow:inset 0 0 0 2px #e8b9cb}
+    .bk-c.ok{background:#e6f5ec;color:inherit;box-shadow:inset 0 0 0 2px #9fd3b3}
+    .bk-msg{text-align:center;font-weight:800;color:#2a7a52;min-height:22px;font-size:14px;margin:0 0 8px}
+    .bk-tip{min-height:84px;display:grid;place-items:center;text-align:center;line-height:1.95;font-size:15.5px;font-weight:700;color:var(--rd-ink);padding:6px 4px}
+    .bk-tip small{display:block;font-weight:500;font-size:12.5px;color:var(--rd-mut);margin-top:4px;direction:ltr}
+  
+    .ann--gr .ann-card{position:relative;border-color:#f0c9d6;background:linear-gradient(135deg,#fff 0%,#fdf0f4 55%,#fff6e3 100%);color:#5a2438;box-shadow:0 8px 22px #c2416c14}
+    .ann--gr .ann-card::before{content:"";position:absolute;left:16px;right:16px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#c2416c 0 50%,#d99a1c 50% 100%);pointer-events:none}
+    .ann--gr .ann-icon{background:linear-gradient(160deg,#c2416c,#d9607f);color:#fff}
+    .ann--gr .ann-title{color:#9d2a52}
+    .ann--gr .ann-sub,.ann--gr .ann-cmp .en{color:#a2596f}
+    .ann--gr .ann-lk{display:flex;flex-wrap:wrap;gap:6px}
+    .ann--gr .ann-lk a{display:inline-flex;flex-direction:column;align-items:center;padding:7px 12px;border-radius:12px;border:1px solid #f0c9d6;background:#fff;color:#9d2a52;font-weight:800;font-size:12.5px;line-height:1.4;text-decoration:none}
+    .ann--gr .ann-lk a.pri{background:linear-gradient(135deg,#a82a57,#d9607f);color:#fff;border-color:#a82a57}
+    .ann--gr .ann-lk a small{font-size:10.5px;font-weight:700;direction:ltr;color:#a2596f}.ann--gr .ann-lk a.pri small{color:#fde4ec}
   </style>
 </head>
   <body>
@@ -8126,6 +8176,33 @@
             </h2>
           </div>
           <div class="rd-rail" id="rdRail">
+            <section class="ann ann--gr" id="annGr" role="region" aria-label="إعلان فعالية">
+  <div class="ann-card">
+    <div class="ann-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10Z"/></svg></div>
+    <div class="ann-body">
+      <span class="rd-newtag" data-added="2026-12-08T13:40:00+04:00">جديد <i lang="en" dir="ltr">NEW</i></span>
+      <div class="ann-cmp"><div class="cr"><b class="ar">محاضرة: لأننا ممتنون… فالقادم أجمل</b></div><div class="cr"><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>الخميس 31 ديسمبر 2026</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8:00 – 9:00 ص</span><span class="en" lang="en" dir="ltr">31 Dec · 8 AM</span></div><div class="cr cr3"><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 0 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>قاعة الخوارزمي · المسرة (+ زووم)</span></div></div>
+      <h2 class="ann-title">لأننا ممتنون… فالقادم أجمل</h2>
+      <span class="ann-sub" lang="en" dir="ltr">Because We Are Grateful… The Best Is Yet to Come</span>
+      <span class="ann-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span>الخميس 31 ديسمبر 2026م</span></span><button type="button" class="rd-more" aria-expanded="false"><span class="t-open">التفاصيل<i class="bn" lang="en" dir="ltr">Details</i></span><span class="t-close">إخفاء<i class="bn" lang="en" dir="ltr">Hide</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="ann-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>8:00 – 9:00 صباحًا</span></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 0 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>قاعة الخوارزمي – مستشفى المسرة</span></span></div>
+      <p class="ann-note">يسرّنا دعوتكم لحضور محاضرة ملهمة: رحلة من الامتنان إلى الأمل، ومن تقدير إنجازات الأمس إلى صناعة طموحات الغد.</p><p class="ann-note">🎙️ تقديم: <b>الكوتش فاطمة الشيزاوي</b> — رئيسة قسم التطوير والتوجيه المهني، مستشفى المسرة.</p><p class="ann-note"><b>«من نِعَم الأمس… إلى طموحات الغد»</b></p><p class="ann-note"><b>الحضور متاح أيضًا عبر زووم</b> — رقم الاجتماع: <bdi lang="en" dir="ltr">885 8840 5994</bdi> · رمز الدخول: <bdi lang="en" dir="ltr">421227</bdi><br>للاستفسار (واتساب): <bdi lang="en" dir="ltr">71500026</bdi></p><p class="ann-note">🌸 بانتظاركم لنبدأ عامًا جديدًا بروح مختلفة!</p>
+      <p class="ann-note ann-en" lang="en" dir="ltr">You are invited to an inspiring talk — a journey from gratitude to hope, from appreciating yesterday’s achievements to shaping tomorrow’s ambitions. Presented by Coach Fatma Al Shezawi, Head of Development &amp; Career Guidance, Al Masarra Hospital. Thursday 31 Dec 2026, 8:00–9:00 AM, Al Khwarizmi Hall, Al Masarra Hospital. Also available via Zoom — Meeting ID 885 8840 5994, Passcode 421227. Inquiries (WhatsApp): 71500026.</p>
+      <p class="ann-note ann-lk"><a class="pri" href="https://docs.google.com/forms/d/e/1FAIpQLSeT0hrrRd-cQnBLeKgkt4O_d5zzXtUb2tyGmdbq9l8ZMeSxPw/viewform?usp=header" target="_blank" rel="noopener">التسجيل<small lang="en" dir="ltr">Register</small></a><a href="https://us06web.zoom.us/j/88588405994?pwd=UQTUoeSl7c4iVYnZluCxe0S43oWGjk.1" target="_blank" rel="noopener">الحضور عبر زووم<small lang="en" dir="ltr">Join via Zoom</small></a><a href="https://wa.me/96871500026" target="_blank" rel="noopener">للاستفسار<small lang="en" dir="ltr">WhatsApp</small></a><a href="https://www.instagram.com/p/DgrO3gZq4tE/?hvrq=dzc3aWd5dHpqbG9n" target="_blank" rel="noopener">إعلان المحاضرة<small lang="en" dir="ltr">Poster · Instagram</small></a></p>
+      <button type="button" class="rd-cal" data-cal-id="annGr" data-cal-title="محاضرة: لأننا ممتنون… فالقادم أجمل — الكوتش فاطمة الشيزاوي" data-cal-start="2026-12-31T08:00:00+04:00" data-cal-end="2026-12-31T09:00:00+04:00" data-cal-loc="قاعة الخوارزمي – مستشفى المسرة (وعبر زووم)" data-cal-desc="محاضرة ملهمة بعنوان «لأننا ممتنون… فالقادم أجمل»، تقديم الكوتش فاطمة الشيزاوي، رئيسة قسم التطوير والتوجيه المهني – مستشفى المسرة. الحضور متاح عبر زووم: https://us06web.zoom.us/j/88588405994?pwd=UQTUoeSl7c4iVYnZluCxe0S43oWGjk.1" aria-label="إضافة إلى التقويم"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg><span>أضف للتقويم</span></button>
+</div>
+    <button type="button" class="ann-close" id="annGrClose" aria-label="إغلاق الإعلان">✕</button>
+  </div>
+</section>
+<script>
+(function(){
+  var box=document.getElementById('annGr'),KEY='annGrClosed2026',END=new Date('2026-12-31T09:00:00+04:00').getTime(),closed=false;
+  try{closed=sessionStorage.getItem(KEY)==='1';}catch(e){}
+  if(Date.now()>=END||closed)box.hidden=true;
+  var b=document.getElementById('annGrClose');
+  if(b)b.addEventListener('click',function(){box.hidden=true;try{sessionStorage.setItem(KEY,'1');}catch(e){}});
+})();
+</script>
             <section class="ann ann--vip" id="annCme" role="region" aria-label="Announcement">
   <div class="ann-card">
     <div class="ann-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 8-4v6M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg></div>
@@ -8361,11 +8438,12 @@
           <a class="rd-tile t-wa" href="#whatsapp"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2L9 8.5Z"/></svg></span><span><span class="rd-name">واتساب الأقسام</span><span class="rd-en" lang="en" dir="ltr">Departments WhatsApp</span></span></a>
           <a class="rd-tile t-srv" href="#services" id="rdSrvOpen"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4h6v3H9zM9 13l2 2 4-4.5"/></svg></span><span><span class="rd-name">كيف أنجز معاملتي؟</span><span class="rd-en" lang="en" dir="ltr">How Do I Complete My Request?</span></span></a>
           <a class="rd-tile t-ws" href="#workshops"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></span><span><span class="rd-name">الورش التدريبية</span><span class="rd-en" lang="en" dir="ltr">Training Workshops</span></span></a>
-          <a class="rd-tile t-leave" href="#leave"><span class="rd-dot" data-until="2026-12-10T10:00:00+04:00" aria-label="تحديث جديد"></span><span class="rd-dot" id="lvDot" aria-label="تحديث جديد"></span><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18m-9 4v4m-2-2h4"/></svg></span><span><span class="rd-name">دليل الإجازات</span><span class="rd-en" lang="en" dir="ltr">Leave Guide</span></span></a>
+          <a class="rd-tile t-leave" href="#leave"><span class="rd-dot" data-until="2026-12-10T10:00:00+04:00" aria-label="تحديث جديد"></span><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18m-9 4v4m-2-2h4"/></svg></span><span><span class="rd-name">دليل الإجازات</span><span class="rd-en" lang="en" dir="ltr">Leave Guide</span></span></a>
           <a class="rd-tile t-off" href="#offers" id="rdOffOpen" role="button" aria-haspopup="dialog"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20l-8-8V4h8l8 8Z"/><circle cx="8" cy="8" r="1.4"/></svg></span><span><span class="rd-name">عروض موظفي الصحة</span><span class="rd-en" lang="en" dir="ltr">Health Staff Offers</span></span></a>
           <a class="rd-tile t-link" href="#links"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span><span class="rd-name">روابط تهمك</span><span class="rd-en" lang="en" dir="ltr">Useful Links</span></span></a>
           <a class="rd-tile t-ph" href="#pharm"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/><path d="m9.2 9.2 5.6 5.6"/></svg></span><span><span class="rd-name">الصيدليات المناوبة</span><span class="rd-en" lang="en" dir="ltr">On-call Pharmacies</span></span></a>
           <a class="rd-tile t-hc" href="#hc-hours"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span><span><span class="rd-name">أوقات عمل المراكز الصحية</span><span class="rd-en" lang="en" dir="ltr">Health Centers Hours</span></span></a>
+          <a class="rd-tile t-brk" href="#brk"><span class="rd-dot rd-blink" data-until="2026-12-15T16:30:00+04:00" aria-label="جديد"></span><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8.5 3.5c-.8 1 .8 1.6 0 2.7M12 3.5c-.8 1 .8 1.6 0 2.7"/></svg></span><span><span class="rd-name">استراحة موظف</span><span class="rd-en" lang="en" dir="ltr">Staff Break</span></span></a>
         </nav>
       </div>
       <div class="rd-bottom">
@@ -10311,6 +10389,47 @@
         </article>
       </div>
     </div>
+    <div class="rd-view" id="view-brk" hidden>
+      <div class="rd-bar ">
+        <div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span></span></a>
+          <div class="rd-bar-title"><span>استراحة موظف</span></div>
+        </div>
+      </div>
+      <div class="rd-wrap bk-wrap">
+        <div id="bkMenu">
+        <p class="bk-intro">دقائق هادئة بين المهام. اختر ما يناسبك، وعُد إلى عملك بذهن أخف. <span lang="en" dir="ltr" style="display:block">A few calm minutes between tasks. Pick what suits you and return refreshed.</span></p>
+        <div class="bk-menu">
+          <a class="bk-m m1" href="#brk/breath"><span class="mi" aria-hidden="true">🌬️</span><span><b>تنفّس عميق</b><small>دقيقة إلى 3 دقائق من الهدوء<span lang="en" dir="ltr" style="display:block">Deep Breathing</span></small></span><span class="go" aria-hidden="true">‹</span></a>
+          <a class="bk-m m2" href="#brk/game"><span class="mi" aria-hidden="true">🍃</span><span><b>ترفيه خفيف</b><small>لعبة مطابقة بسيطة وسريعة<span lang="en" dir="ltr" style="display:block">Light Fun</span></small></span><span class="go" aria-hidden="true">‹</span></a>
+          <a class="bk-m m3" href="#brk/tip"><span class="mi" aria-hidden="true">💡</span><span><b>فائدة سريعة</b><small>سطر أو سطران مفيدان<span lang="en" dir="ltr" style="display:block">Quick Tip</span></small></span><span class="go" aria-hidden="true">‹</span></a>
+        </div>
+        </div>
+        <div id="bkSec" hidden>
+        <a class="bk-backs" href="#brk">‹ رجوع للأقسام <span lang="en" dir="ltr">/ Sections</span></a>
+        <section class="bk-card" id="bkS1" aria-labelledby="bkT1">
+          <h3 id="bkT1">🌬️ تنفّس عميق <small lang="en" dir="ltr">Deep Breathing</small></h3>
+          <p class="bk-sub">شهيق 4 ثوانٍ · حبس 2 · زفير 6 / Inhale 4 · Hold 2 · Exhale 6</p>
+          <div class="bk-seg" role="group" aria-label="المدة"><button type="button" data-m="1" aria-pressed="true">1 د</button><button type="button" data-m="2" aria-pressed="false">2 د</button><button type="button" data-m="3" aria-pressed="false">3 د</button></div>
+          <div class="bk-stage"><div class="bk-orb" id="bkOrb"></div><div class="bk-lbl" id="bkLbl" aria-live="polite"><span>جاهز؟<small lang="en" dir="ltr">Ready?</small></span></div></div>
+          <div class="bk-time" id="bkTime"></div>
+          <button type="button" class="bk-btn" id="bkGo">ابدأ / Start</button>
+        </section>
+        <section class="bk-card" id="bkS2" aria-labelledby="bkT2">
+          <h3 id="bkT2">🍃 ترفيه خفيف <small lang="en" dir="ltr">Light Fun</small></h3>
+          <p class="bk-sub">اقلب بطاقتين وابحث عن المتشابهتين / Flip two cards to find a matching pair</p>
+          <div class="bk-bar"><span id="bkMoves">المحاولات: 0</span><span id="bkPairs" dir="ltr">0 / 6</span></div>
+          <div class="bk-grid" id="bkGrid"></div>
+          <div class="bk-msg" id="bkMsg"></div>
+          <button type="button" class="bk-btn alt" id="bkNew">إعادة اللعب / Play again</button>
+        </section>
+        <section class="bk-card" id="bkS3" aria-labelledby="bkT3">
+          <h3 id="bkT3">💡 فائدة سريعة <small lang="en" dir="ltr">Quick Tip</small></h3>
+          <div class="bk-tip" id="bkTip" aria-live="polite"></div>
+          <button type="button" class="bk-btn alt" id="bkMore">فائدة أخرى / Another tip</button>
+        </section>
+        </div>
+      </div>
+    </div>
     <div class="rd-view" id="view-leave-emg" hidden>
       <div class="rd-bar ">
         <div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#leave"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span></span></a>
@@ -11399,7 +11518,7 @@
           news:'view-news',workshops:'view-workshops',dirdepts:'view-dd','hc-hours':'view-hours','hc-ibri':'view-hours','hc-yanqul':'view-hours','hc-dhank':'view-hours',
           pharm:'view-pharm','pharm-ibri':'view-pharm-ibri','pharm-yanqul':'view-pharm-yanqul','pharm-dhank':'view-pharm-dhank','leave-mat':'view-leave-mat',
           'leave-kid':'view-leave-kid','leave-emg':'view-leave-emg','leave-haj':'view-leave-haj','leave-unp':'view-leave-unp','ws-pdcg':'view-ws-pdcg',cert:'view-cert',mission:'view-mission',services:'view-srv','ws-hrd':'view-ws-hrd',leave:'view-leave',offers:'view-offers',links:'view-links',
-          whatsapp:'view-wa'
+          whatsapp:'view-wa',brk:'view-brk'
         };
         var views=[].slice.call(document.querySelectorAll('.rd-view'));
         var dv=document.getElementById('view-directory'),inp=document.getElementById('searchInput');
@@ -11436,6 +11555,7 @@
             m='dept';
             row=document.getElementById('r-'+h.slice(5));
           }
+          else if(h.indexOf('brk')===0)target='view-brk';
           else if(simple[h])target=simple[h];
           views.forEach(function(v){
             v.hidden=(v.id!==target);
@@ -13005,5 +13125,78 @@ var t=d.parentNode;t.addEventListener('click',hide);})();</script>
   setTimeout(function(){try{skip.focus();}catch(e){}},50);
 })();
 </script>
+
+    <script>
+      (function(){
+        var view=document.getElementById('view-brk');if(!view)return;
+        var TIPS=[["اشرب كوب ماء الآن؛ الجفاف الخفيف يُتعب التركيز دون أن نشعر.", "A glass of water now helps focus — mild dehydration tires us without notice."], ["كل ساعة تقريبًا: قف وحرّك كتفيك وظهرك لدقيقة.", "About once an hour, stand and move your shoulders and back for a minute."], ["قاعدة 20-20-20: كل 20 دقيقة انظر إلى شيء يبعد 6 أمتار لمدة 20 ثانية.", "20-20-20 rule: every 20 minutes, look at something 6 metres away for 20 seconds."], ["اجلس بظهر مستقيم وقدمين على الأرض، وارفع الشاشة إلى مستوى العينين.", "Sit with a straight back, feet on the floor, screen at eye level."], ["ابدأ يومك بثلاث مهام فقط تهمّك أكثر، وما بعدها إضافة.", "Start the day with just three priority tasks; anything more is a bonus."], ["قبل الاجتماع: اسأل نفسك ما القرار الذي نريد الخروج به؟", "Before a meeting, ask: what decision do we want to leave with?"], ["اكتب الطلب في الرسالة بجملة واضحة في أولها، توفّر وقتك ووقت غيرك.", "Put the request in the first sentence of your message; it saves everyone’s time."], ["اترك هاتفك بعيدًا عن متناول يدك لمدة 25 دقيقة وأنجز مهمة واحدة.", "Keep your phone out of reach for 25 minutes and finish one task."], ["كلمة شكر قصيرة لزميل اليوم قد تغيّر مزاج يومه بالكامل.", "A short thank-you to a colleague today can change their whole day."], ["خذ نفسًا بطيئًا: شهيق 4 ثوانٍ، وزفير أطول من الشهيق.", "Take a slow breath: inhale for 4 seconds, exhale longer than you inhaled."], ["المشي 5 دقائق بعد الجلوس الطويل ينعش الجسم والذهن.", "A 5-minute walk after long sitting refreshes body and mind."], ["لا تؤجّل النوم المبكر؛ النوم الكافي أفضل من أي مشروب منبّه.", "Don’t skimp on sleep; enough sleep beats any energy drink."], ["رتّب مكتبك قبل المغادرة دقيقتين، وستشكر نفسك صباح الغد.", "Tidy your desk for two minutes before leaving; tomorrow-you will thank you."], ["احتفظ بدفتر صغير لتدوين الأفكار العابرة بدل تذكّرها طول الوقت.", "Keep a small notebook for passing thoughts instead of holding them in your head."], ["أغمض عينيك 20 ثانية بعد وقت طويل أمام الشاشة.", "Close your eyes for 20 seconds after long screen time."], ["استخدم السلم بدل المصعد عندما تسمح الظروف؛ حركة صغيرة تتراكم.", "Take the stairs when you can; small movements add up."], ["تناول وجبة خفيفة تحتوي على بروتين أو مكسرات بدل الحلويات وحدها.", "Choose a snack with protein or nuts rather than sweets alone."], ["الاعتذار السريع عن الخطأ الصغير يوفّر كثيرًا من سوء الفهم.", "A quick apology for a small mistake prevents a lot of misunderstanding."], ["افصل ذهنك عن العمل عند الخروج: خصّص أول نصف ساعة في البيت للأسرة.", "Switch off on leaving: give the first half hour at home to family."], ["حين تشعر بالضغط، اكتب ما يشغلك في ثلاثة أسطر ثم ابدأ بأصغر خطوة.", "When pressured, write what’s on your mind in three lines, then take the smallest step."], ["قلّل من فتح البريد كل لحظة؛ خصّص وقتين أو ثلاثة في اليوم لمراجعته.", "Check email in two or three set slots instead of constantly."], ["الإنصات الجيد: انتظر انتهاء المتحدث، ثم أعد ما فهمته بإيجاز.", "Good listening: wait for the speaker to finish, then briefly repeat what you understood."], ["اجعل زجاجة الماء أمامك دائمًا؛ ما تراه تفعله.", "Keep your water bottle in view; what you see, you do."], ["ابتسامة صادقة عند اللقاء تُخفّف توتر المكان.", "A sincere smile on meeting someone eases the room."]];
+        function $(i){return document.getElementById(i)}
+        /* --- التنفس --- */
+        var mins=1,run=false,tm=null,t0=0,orb=$('bkOrb'),lbl=$('bkLbl'),tl=$('bkTime'),go=$('bkGo'),phase=-1;
+        var PH=[{ar:'شهيق',en:'Inhale',s:4,sc:1.5},{ar:'حبس',en:'Hold',s:2,sc:1.5},{ar:'زفير',en:'Exhale',s:6,sc:1}],CY=12;
+        function setLbl(a,e){lbl.innerHTML='<span>'+a+'<small lang="en" dir="ltr">'+e+'</small></span>'}
+        function fmt(n){n=Math.max(0,Math.ceil(n));return Math.floor(n/60)+':'+('0'+n%60).slice(-2)}
+        function stop(done){
+          run=false;clearInterval(tm);phase=-1;orb.style.transitionDuration='1.2s';orb.style.transform='scale(1)';
+          go.textContent='ابدأ / Start';
+          if(done){setLbl('أحسنت 🌿','Well done');tl.textContent='انتهت الجلسة / Session complete'}else{setLbl('جاهز؟','Ready?');tl.textContent=''}
+        }
+        function tick(){
+          var el=(Date.now()-t0)/1000,total=mins*60;
+          if(el>=total){stop(true);return}
+          var c=el%CY,p=c<4?0:c<6?1:2;
+          tl.textContent=fmt(total-el);
+          if(p!==phase){phase=p;var P=PH[p];setLbl(P.ar,P.en);orb.style.transitionDuration=P.s+'s';orb.style.transform='scale('+P.sc+')'}
+        }
+        go.addEventListener('click',function(){
+          if(run){stop(false);return}
+          run=true;t0=Date.now();go.textContent='إيقاف / Stop';tick();tm=setInterval(tick,250);
+        });
+        [].forEach.call(document.querySelectorAll('.bk-seg button'),function(b){b.addEventListener('click',function(){
+          if(run)stop(false);mins=+b.dataset.m;[].forEach.call(document.querySelectorAll('.bk-seg button'),function(x){x.setAttribute('aria-pressed',x===b)});
+        })});
+        /* --- المطابقة --- */
+        var EM=['🌿','🌊','☀️','🌙','⭐','🍃'],cards=[],open=[],lock=false,moves=0,pairs=0,grid=$('bkGrid');
+        function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+        function newGame(){
+          cards=shuffle(EM.concat(EM));open=[];lock=false;moves=0;pairs=0;$('bkMsg').textContent='';
+          $('bkMoves').textContent='المحاولات: 0';$('bkPairs').textContent='0 / 6';
+          grid.innerHTML=cards.map(function(c,i){return '<button type="button" class="bk-c" data-i="'+i+'" aria-label="بطاقة '+(i+1)+'">'+c+'</button>'}).join('');
+        }
+        grid.addEventListener('click',function(e){
+          var b=e.target.closest('.bk-c');if(!b||lock||b.classList.contains('up')||b.classList.contains('ok'))return;
+          b.classList.add('up');open.push(b);
+          if(open.length===2){
+            moves++;$('bkMoves').textContent='المحاولات: '+moves;
+            var a=open[0],c=open[1];
+            if(cards[a.dataset.i]===cards[c.dataset.i]){
+              a.classList.replace('up','ok');c.classList.replace('up','ok');open=[];pairs++;$('bkPairs').textContent=pairs+' / 6';
+              if(pairs===6)$('bkMsg').textContent='أحسنت! 🌿 Well done!';
+            }else{lock=true;setTimeout(function(){a.classList.remove('up');c.classList.remove('up');open=[];lock=false},700)}
+          }
+        });
+        $('bkNew').addEventListener('click',newGame);newGame();
+        /* --- فائدة --- */
+        var bag=[],last=-1;
+        function nextTip(){
+          if(!bag.length){bag=shuffle(TIPS.map(function(_,i){return i}));if(bag[bag.length-1]===last)bag.unshift(bag.pop())}
+          last=bag.pop();var t=TIPS[last];
+          $('bkTip').innerHTML='<span>'+t[0]+'<small lang="en">'+t[1]+'</small></span>';
+        }
+        $('bkMore').addEventListener('click',nextTip);nextTip();
+        /* إيقاف التمرين عند مغادرة الصفحة */
+        var menu=$('bkMenu'),sec=$('bkSec'),backBtn=view.querySelector('.rd-btn-back');
+        function route(){
+          var m=(location.hash||'').match(/^#brk\/(breath|game|tip)$/);
+          if(run&&!m)stop(false);
+          if(run&&m&&m[1]!=='breath')stop(false);
+          menu.hidden=!!m;sec.hidden=!m;
+          ['breath','game','tip'].forEach(function(k,i){$('bkS'+(i+1)).hidden=!(m&&m[1]===k)});
+          if(backBtn)backBtn.setAttribute('href',m?'#brk':'#home');
+        }
+        window.addEventListener('hashchange',function(){if(/^#brk/.test(location.hash)){route();window.scrollTo(0,0)}else if(run)stop(false)});
+        route();
+      })();
+    </script>
 </body>
 </html>

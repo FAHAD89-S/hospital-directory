@@ -8163,6 +8163,32 @@
     .oc-empty{text-align:center;color:#6b7b79;padding:22px 0;font-weight:700}
     .oc-empty small{display:block;font-weight:500;font-size:12px}
 
+
+    /* ===== قائمة التقويم ===== */
+    .menu-btn{flex:none;width:42px;height:42px;border-radius:13px;border:1.5px solid var(--rd-line,#e3e0d4);background:#fff;color:#10302d;display:grid;place-items:center;cursor:pointer;margin-inline-end:10px;padding:0}
+    .menu-btn{position:relative}.menu-btn .menu-dot{top:-3px;left:-3px;right:auto}.menu-btn svg{width:22px;height:22px}
+    #rdMenu{position:fixed;top:64px;inset-inline-start:12px;z-index:99990;min-width:270px;max-width:calc(100vw - 24px);background:#fff;border:1.5px solid #dfe6e3;border-radius:18px;box-shadow:0 18px 40px rgba(16,48,45,.22);padding:8px;display:none;animation:bdIn .18s ease-out}
+    #rdMenu.on{display:block}
+    #rdMenu a{display:flex;align-items:center;gap:11px;padding:12px;border-radius:12px;text-decoration:none;color:#10302d;font-weight:800;font-size:14.5px;line-height:1.4}
+    #rdMenu a:active,#rdMenu a:hover{background:#eef5f3}
+    #rdMenu a i{flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-style:normal;font-size:17px;background:var(--w);color:var(--c)}
+    #rdMenu a small{display:block;font-weight:500;font-size:11.5px;color:#6b7b79;direction:ltr;text-align:start}
+    #rdMenuBg{position:fixed;inset:0;z-index:99980;display:none}
+    #rdMenuBg.on{display:block}
+    #view-cal .cal-lead{font-size:13.5px;color:#4b5b59;margin:2px 2px 12px;line-height:1.7}
+    #view-cal .cal-m{margin:18px 2px 8px;font-size:17px;font-weight:900;color:#10302d;display:flex;align-items:baseline;gap:8px}
+    #view-cal .cal-m small{font-size:11.5px;font-weight:600;color:#6b7b79;direction:ltr}
+    #view-cal .cal-i{display:flex;gap:12px;align-items:center;background:#fff;border:1.5px solid #e3e8e6;border-inline-start:5px solid var(--c);border-radius:16px;padding:10px 12px;margin:0 0 9px}
+    #view-cal .cal-d{flex:none;width:58px;text-align:center;line-height:1.1}
+    #view-cal .cal-d b{display:block;font-size:22px;font-weight:900;color:var(--c);font-variant-numeric:tabular-nums}
+    #view-cal .cal-d span{font-size:11px;color:#6b7b79;font-weight:700}
+    #view-cal .cal-t{min-width:0;flex:1}
+    #view-cal .cal-t b{display:block;font-size:14.5px;font-weight:900;color:#10302d;line-height:1.45}
+    #view-cal .cal-t small{display:block;font-size:12px;color:#6b7b79;direction:ltr;text-align:start;line-height:1.5}
+    #view-cal .cal-t em{display:block;font-style:normal;font-size:11.5px;color:#8a6a1a;margin-top:2px;font-weight:700}
+    #view-cal .cal-k{flex:none;font-size:11px;font-weight:800;color:var(--c);background:var(--w);border-radius:999px;padding:3px 9px}
+    #view-cal .cal-src{font-size:11.5px;color:#6b7b79;line-height:1.7;margin:16px 2px 6px;text-align:center}
+
     /* ===== استراحة موظف ===== */
     .t-brk{--acc:#c0577f;--wash:#fbe6ee}
     @keyframes dotBlink{0%,100%{opacity:1}50%{opacity:.35}}
@@ -8228,7 +8254,7 @@
     <a class="skip-link" href="#directory">تجاوز إلى دليل الأقسام / Skip to directory</a>
     <div class="brandbar">
       <div class="brand-inner">
-        <div class="brand"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21V3h8v18M3 21V9h5m8 0h5v12M10 7h4m-2-2v4M10 13h4m-4 4h4M1 21h22"/></svg>
+        <button type="button" class="menu-btn" id="rdMenuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="rdMenu"><span class="rd-dot rd-blink menu-dot" data-until="2027-01-05T10:04:20+04:00" aria-label="جديد"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button><div class="brand"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21V3h8v18M3 21V9h5m8 0h5v12M10 7h4m-2-2v4M10 13h4m-4 4h4M1 21h22"/></svg>
           <div><strong>مستشفى عبري المرجعي</strong><span lang="en" dir="ltr">Ibri Regional Hospital</span>
           </div>
         </div><span class="internal-tag">دليل التواصل الداخلي · Internal Directory</span><button type="button" class="theme-btn" id="rdTheme" aria-pressed="false" aria-label="تبديل الوضع الليلي"><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg><span class="theme-t"><span class="t-d">ليلي</span><span class="t-l">عادي</span></span></button>
@@ -8275,32 +8301,8 @@
   if(b)b.addEventListener('click',function(){box.hidden=true;try{sessionStorage.setItem(KEY,'1');}catch(e){}});
 })();
 </script>
-            <section class="ann ann--reg" id="annReg" role="region" aria-label="فعالية">
-  <div class="ann-card">
-    <div class="ann-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10Z"/><path d="M12 10.5v4M10 12.5h4" stroke-width="2"/></svg></div>
-    <div class="ann-body">
-      <span class="rd-newtag" data-added="2026-12-18T19:30:00+04:00">جديد <i lang="en" dir="ltr">NEW</i></span>
-      <div class="ann-cmp"><div class="cr"><b class="ar">دورة الإنعاش القلبي (BLS &amp; ACLS)</b></div><div class="cr"><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>التسجيل من 20/12/2026</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>البرنامج: يناير 2027</span></div><div class="cr cr3"><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 11.5a3 3 0 1 0 0-6M21.5 20a5.5 5.5 0 0 0-3.5-5"/></svg>مجانًا لموظفي المستشفى</span></div></div>
-      <h2 class="ann-title">دورة الإنعاش القلبي الأساسي والمتقدم</h2>
-      <span class="ann-sub" lang="en" dir="ltr">BLS &amp; ACLS Course · January 2027 · Registration opens 20 Dec</span>
-      <span class="ann-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span>يناير 2027م · التسجيل من 20 ديسمبر</span></span><button type="button" class="rd-more" aria-expanded="false"><span class="t-open">التفاصيل<i class="bn" lang="en" dir="ltr">Details</i></span><span class="t-close">إخفاء<i class="bn" lang="en" dir="ltr">Hide</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-      <div class="ann-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span>التسجيل اعتبارًا من 20/12/2026 حتى اكتمال المقاعد</span></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 11.5a3 3 0 1 0 0-6M21.5 20a5.5 5.5 0 0 0-3.5-5"/></svg><span>مجانًا لموظفي مستشفى عبري</span></span></div>
-      <p class="ann-note">يسرّ قسم التطوير الوظيفي والتوجيه المهني الإعلان عن فتح باب التسجيل في برنامج الإنعاش القلبي الأساسي والمتقدم (BLS &amp; ACLS) المقرر في شهر يناير 2027.</p><p class="ann-note">يبدأ استقبال طلبات التسجيل اعتبارًا من <b>20/12/2026</b>. البرامج مقدمة مجانًا لموظفي مستشفى عبري، وتُقبل الطلبات حتى اكتمال المقاعد المتاحة.</p><p class="ann-note">للتواصل والتسجيل: قسم التطوير الوظيفي والتوجيه المهني — تحويلة <bdi lang="en" dir="ltr">2118</bdi> / <bdi lang="en" dir="ltr">2053</bdi> · واتساب <bdi lang="en" dir="ltr">25881110</bdi></p>
-      <p class="ann-note ann-en" lang="en" dir="ltr">The Professional Development &amp; Career Guidance Department (PDCGD) is pleased to announce that registration is now open for BLS &amp; ACLS scheduled for January 2027. Registration will be accepted starting from 20/12/2026 and remains open until all available seats are filled. Free for Ibri Hospital staff. Contact: PDCG Department — ext. 2118, 2053 · WhatsApp 25881110.</p>
-      <p class="ann-note ann-lk"><a class="pri" href="https://wa.me/96825881110" target="_blank" rel="noopener">سجّل الآن<small lang="en" dir="ltr">WhatsApp</small></a><a href="tel:25882118">اتصال 2118<small lang="en" dir="ltr">Call ext. 2118</small></a><a href="tel:25882053">اتصال 2053<small lang="en" dir="ltr">Call ext. 2053</small></a></p>
-</div>
-    <button type="button" class="ann-close" id="annRegClose" aria-label="إغلاق الإعلان">✕</button>
-  </div>
-</section>
-<script>
-(function(){
-  var box=document.getElementById('annReg'),KEY='annRegClosed2026',END=new Date('2027-01-31T23:59:00+04:00').getTime(),closed=false;
-  try{closed=sessionStorage.getItem(KEY)==='1';}catch(e){}
-  if(Date.now()>=END||closed)box.hidden=true;
-  var b=document.getElementById('annRegClose');
-  if(b)b.addEventListener('click',function(){box.hidden=true;try{sessionStorage.setItem(KEY,'1');}catch(e){}});
-})();
-</script>
+            
+
             <section class="ann ann--gr" id="annGr" role="region" aria-label="إعلان فعالية">
   <div class="ann-card">
     <div class="ann-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10Z"/></svg></div>
@@ -8564,7 +8566,7 @@
           <a class="rd-tile t-srv" href="#services" id="rdSrvOpen"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4h6v3H9zM9 13l2 2 4-4.5"/></svg></span><span><span class="rd-name">كيف أنجز معاملتي؟</span><span class="rd-en" lang="en" dir="ltr">How Do I Complete My Request?</span></span></a>
           <a class="rd-tile t-ws" href="#workshops"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></span><span><span class="rd-name">الورش التدريبية</span><span class="rd-en" lang="en" dir="ltr">Training Workshops</span></span></a>
           <a class="rd-tile t-leave" href="#leave"><span class="rd-dot" data-until="2026-12-10T10:00:00+04:00" aria-label="تحديث جديد"></span><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18m-9 4v4m-2-2h4"/></svg></span><span><span class="rd-name">دليل الإجازات</span><span class="rd-en" lang="en" dir="ltr">Leave Guide</span></span></a>
-          <a class="rd-tile t-off" href="#offers" id="rdOffOpen" role="button" aria-haspopup="dialog"><span class="rd-dot rd-blink" data-until="2027-01-02T07:04:14+04:00" aria-label="جديد"></span><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20l-8-8V4h8l8 8Z"/><circle cx="8" cy="8" r="1.4"/></svg></span><span><span class="rd-name">عروض موظفي الصحة</span><span class="rd-en" lang="en" dir="ltr">Health Staff Offers</span></span></a>
+          <a class="rd-tile t-off" href="#offers" id="rdOffOpen" role="button" aria-haspopup="dialog"><span class="rd-dot rd-blink" data-until="2027-01-05T10:04:20+04:00" aria-label="جديد"></span><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20l-8-8V4h8l8 8Z"/><circle cx="8" cy="8" r="1.4"/></svg></span><span><span class="rd-name">عروض موظفي الصحة</span><span class="rd-en" lang="en" dir="ltr">Health Staff Offers</span></span></a>
           <a class="rd-tile t-link" href="#links"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span><span class="rd-name">روابط تهمك</span><span class="rd-en" lang="en" dir="ltr">Useful Links</span></span></a>
           <a class="rd-tile t-ph" href="#pharm"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/><path d="m9.2 9.2 5.6 5.6"/></svg></span><span><span class="rd-name">الصيدليات المناوبة</span><span class="rd-en" lang="en" dir="ltr">On-call Pharmacies</span></span></a>
           <a class="rd-tile t-hc" href="#hc-hours"><span class="rd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span><span><span class="rd-name">أوقات عمل المراكز الصحية</span><span class="rd-en" lang="en" dir="ltr">Health Centers Hours</span></span></a>
@@ -10487,7 +10489,7 @@
         </p>
         <div class="ph-hub"><a class="ph-card" href="#pharm-ibri"><span class="ph-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/><path d="m9.2 9.2 5.6 5.6"/></svg></span><span class="ph-txt"><b>الصيدليات المناوبة في ولاية عبري</b><small lang="en" dir="ltr">On-call pharmacies · Ibri</small><em class="ph-peek" data-peek="ibri"></em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><a class="ph-card" href="#pharm-yanqul"><span class="ph-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/><path d="m9.2 9.2 5.6 5.6"/></svg></span><span class="ph-txt"><b>الصيدليات المناوبة في ولاية ينقل</b><small lang="en" dir="ltr">On-call pharmacies · Yanqul</small><em class="ph-peek" data-peek="yanqul"></em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><a class="ph-card" href="#pharm-dhank"><span class="ph-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-40 12 12)"/><path d="m9.2 9.2 5.6 5.6"/></svg></span><span class="ph-txt"><b>الصيدليات المناوبة في ولاية ضنك</b><small lang="en" dir="ltr">On-call pharmacies · Dhank</small><em class="ph-peek" data-peek="dhank"></em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
         </div>
-        <p class="ph-src">جدول شهر ديسمبر 2026 · المديرية العامة للخدمات الصحية بمحافظة الظاهرة – قسم سلامة الدواء · مركز الاتصال <a href="tel:24441999">24441999</a>
+        <p class="ph-src">جدول شهر يناير 2027 · المديرية العامة للخدمات الصحية بمحافظة الظاهرة – قسم سلامة الدواء · مركز الاتصال <a href="tel:24441999">24441999</a>
         </p>
       </div>
     </div>
@@ -10696,6 +10698,19 @@
         </article>
       </div>
     </div>
+    <div class="rd-view" id="view-cal" hidden>
+      <div class="rd-bar ">
+        <div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span></span></a>
+          <div class="rd-bar-title"><span id="calT">التقويم الصحي 2027</span><span class="en" id="calTe" lang="en" dir="ltr">Health Calendar 2027</span>
+          </div>
+        </div>
+      </div>
+      <div class="rd-wrap">
+        <p class="cal-lead" id="calLead"></p>
+        <div id="calList"></div>
+        <p class="cal-src" id="calSrc"></p>
+      </div>
+    </div>
     <div class="rd-view" id="view-brk" hidden>
       <div class="rd-bar ">
         <div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span></span></a>
@@ -10839,8 +10854,9 @@
         <div class="off-list">
 <a class="off-item" href="#offers-ath"><span class="off-logo" aria-hidden="true" style="background:#1b5e6b;font-size:20px">أ</span><span class="off-t"><b>عمرة رمضان – مناسك الحرمين (أثر)</b><small>4 ليالٍ في مكة · من 310 ر.ع</small><em>رمضان 1448هـ</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
 <a class="off-item" href="#offers-mak"><span class="off-logo" aria-hidden="true" style="background:#1f2f6b;font-size:20px">م</span><span class="off-t"><b>رحلات رمضان – المكارم للحج والعمرة</b><small>رحلتان من 290 ر.ع</small><em>فبراير 2027</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
-<a class="off-item" href="#offers-oo"><span class="off-logo" aria-hidden="true">O</span><span class="off-t"><b>عرض Ooredoo لموظفي وزارة الصحة</b><small>باقات «شهري» من 10 إلى 50 ريالاً عمانياً</small><em>ينتهي 31 ديسمبر 2026</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
-        </div>
+        <a class="off-item" href="#offers-wd"><span class="off-logo" aria-hidden="true" style="background:#7a4a22;font-size:20px">W</span><span class="off-t"><b>شاليهات WoooDy</b><small>ثلاثة خيارات من 50 ر.ع</small><em>خصم حتى <bdi dir="ltr">41%</bdi></em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
+<a class="off-item" href="#offers-sh"><span class="off-logo" aria-hidden="true" style="background:#0f7f7a;font-size:20px">ش</span><span class="off-t"><b>مستشفى شفاء</b><small>استشارة من 5 ر.ع · خصومات حتى <bdi dir="ltr">20%</bdi></small><em>لموظفي الصحة وعائلاتهم</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
+</div>
       </div>
     </div>
     <div class="rd-view" id="view-offers-ath" hidden>
@@ -10903,499 +10919,38 @@
         </div>
       </div>
     </div>
-    <div class="rd-view" id="view-offers-oo" hidden>
-      <div class="rd-bar ">
-        <div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#offers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span><small lang="en" dir="ltr">Back</small></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span><small lang="en" dir="ltr">Home</small></span></a>
-          <div class="rd-bar-title"><span>عرض Ooredoo</span><span class="en" lang="en" dir="ltr">Ooredoo Offer</span>
-          </div>
-        </div>
-      </div>
-      <div class="rd-wrap">
-        <div class="offers-list">
-          <article class="offer offer--ooredoo">
-            <div class="offer-head"><span class="offer-logo" aria-hidden="true">O</span>
-              <div>
-                <h3>عرض Ooredoo لموظفي وزارة الصحة
-                </h3>
-              </div>
-            </div>
-            <p class="offer-desc">باقات «شهري» للهاتف النقال (نظام الدفع الآجل) بمزايا مميزة لموظفي وزارة الصحة الموقّرين، بأسعار من 10 إلى 50 ريالاً عمانياً شهرياً.
-            </p>
-            <div class="offer-meta"><span class="chip chip-warn">ينتهي 31 ديسمبر 2026</span>
-            </div>
-            <div class="oo-wrap">
-              <details class="oo-d" open>
-                <summary>جدول الباقات والمزايا<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                </summary>
-                <div class="oo-b">
-                  <div class="oo-scroll">
-                    <table class="oo-t"><colgroup><col style="width:35%"><col style="width:10.8%"><col style="width:11.5%"><col style="width:11.5%"><col style="width:11.5%"><col style="width:11.5%"><col style="width:11.5%"></colgroup>
-                      <thead>
-                        <tr>
-                          <th>الباقة
-                          </th>
-                          <th>10<small>شهري</small>
-                          </th>
-                          <th>12<small>شهري</small>
-                          </th>
-                          <th>18<small>شهري</small>
-                          </th>
-                          <th>23<small>شهري</small>
-                          </th>
-                          <th>27<small>شهري</small>
-                          </th>
-                          <th>50<small>شهري</small>
-                          </th>
-                        </tr>
-                        <tr class="oo-price">
-                          <th>التعرفة الشهرية* (ريال عماني)
-                          </th>
-                          <th>10
-                          </th>
-                          <th>12
-                          </th>
-                          <th>18
-                          </th>
-                          <th>23
-                          </th>
-                          <th>27
-                          </th>
-                          <th>50
-                          </th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr class="oo-sec">
-                          <th colspan="7">المكالمات
-                          </th>
-                        </tr>
-                        <tr>
-                          <th>دقائق محلية (دقيقة)
-                          </th>
-                          <td>1500
-                          </td>
-                          <td>بلا حدود
-                          </td>
-                          <td>بلا حدود
-                          </td>
-                          <td>بلا حدود
-                          </td>
-                          <td>بلا حدود
-                          </td>
-                          <td>بلا حدود
-                          </td>
-                        </tr>
-                        <tr>
-                          <th>دقائق دولية لدول مجلس التعاون الخليجي، الهند، بنجلاديش، باكستان (دقيقة)
-                          </th>
-                          <td>-
-                          </td>
-                          <td>-
-                          </td>
-                          <td>200
-                          </td>
-                          <td>800
-                          </td>
-                          <td>1000
-                          </td>
-                          <td>1000
-                          </td>
-                        </tr>
-                        <tr>
-                          <th>الدقائق الدولية (دقيقة)
-                          </th>
-                          <td>50
-                          </td>
-                          <td>100
-                          </td>
-                          <td>200
-                          </td>
-                          <td>200
-                          </td>
-                          <td>250
-                          </td>
-                          <td>500
-                          </td>
-                        </tr>
-                        <tr class="oo-sec">
-                          <th colspan="7">البيانات
-                          </th>
-                        </tr>
-                        <tr>
-                          <th>إجمالي البيانات (جيجابايت)
-                          </th>
-                          <td>28
-                          </td>
-                          <td>36
-                          </td>
-                          <td>95
-                          </td>
-                          <td>126
-                          </td>
-                          <td>138
-                          </td>
-                          <td>285
-                          </td>
-                        </tr>
-                        <tr>
-                          <th>محلية وتجوال في دول مجلس التعاون الخليجي** (جيجابايت)
-                          </th>
-                          <td>15
-                          </td>
-                          <td>25
-                          </td>
-                          <td>40
-                          </td>
-                          <td>60
-                          </td>
-                          <td>70
-                          </td>
-                          <td>200
-                          </td>
-                        </tr>
-                        <tr>
-                          <th>بيانات محلية (جيجابايت)
-                          </th>
-                          <td>12
-                          </td>
-                          <td>10
-                          </td>
-                          <td>50
-                          </td>
-                          <td>60
-                          </td>
-                          <td>60
-                          </td>
-                          <td>60
-                          </td>
-                        </tr>
-                        <tr>
-                          <th>بيانات التجوال العالمي (جيجابايت)
-                          </th>
-                          <td>1
-                          </td>
-                          <td>1
-                          </td>
-                          <td>5
-                          </td>
-                          <td>6
-                          </td>
-                          <td>8
-                          </td>
-                          <td>25
-                          </td>
-                        </tr>
-                        <tr class="oo-sec">
-                          <th colspan="7">الأجهزة الذكية
-                          </th>
-                        </tr>
-                        <tr>
-                          <th>قسيمة تخفيض من قيمة الجهاز مع التقسيط عامين
-                          </th>
-                          <td>-
-                          </td>
-                          <td>5%
-                          </td>
-                          <td>10%
-                          </td>
-                          <td>10%
-                          </td>
-                          <td>10%
-                          </td>
-                          <td>10%
-                          </td>
-                        </tr>
-                        <tr class="oo-roam">
-                          <th>التجوال — تجول بباقتك المحلية
-                          </th>
-                          <td colspan="6">سافر مع باقتك المحلية على البيانات والمكالمات في 31 دولة حول العالم
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                  <p class="oo-fn">* تطبق الشروط والاحكام. التعرفة لا تشمل ضريبة القيمة المضافة.<br>** مع ترحيل البيانات.
-                  </p>
-                </div>
-              </details>
-              <details class="oo-d">
-                <summary>المزايا والشروط والأحكام<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                </summary>
-                <div class="oo-b">
-                  <ul class="oo-ul">
-                    <li>هذا العرض مخصص لموظفي وزارة الصحة والمتقاعدين منها.
-                    </li>
-                    <li>العرض متاح للمشتركين الجدد، وللعملاء الحاليين عند ترقية الباقة فقط، وكذلك للعملاء المنتقلين من مشغل آخر.
-                    </li>
-                    <li>خصم 100% على رسوم تفعيل شريحة SIM جديدة.
-                    </li>
-                    <li>دقائق المكالمات الدولية صالحة الى 110 دولة. وللإطلاع على قائمة الدول قم زيارة الرابط: www.ooredoo.om/Shahry
-                    </li>
-                    <li>يمكن استخدام الإنترنت المتضمن محليًا وفي دول مجلس التعاون الخليجي، وبمجرد استهلاك البيانات بالكامل، ستنخفض سرعة التصفح المحلي إلى 128 كيلوبت في الثانية.
-                    </li>
-                    <li>بيانات التجوال العالمي يمكن الاستفادة منها الى 110 دولة مدرجة في Passport World. للمزيد من التفاصيل قم بزيارة الرابط: www.ooredoo.om/passport
-                    </li>
-                    <li>مع خدمة تجول بباقتك المحلية استخدم البيانات ودقائق المكالمات الأساسية في الباقة محلياً وفي دول مجلس التعاون الخليجي ودول اخرى (31 دولة).
-                    </li>
-                    <li>تطبق سياسة الاستخدام العادل على خدمة تجول بباقتك المحلية: على المكالمات 30 دقيقة شهريًا (لا تتضمن المكالمات الدولية الصادرة أثناء التجوال ما عدا إلى سلطنة عمان) وعلى البيانات: 25 جي بي شهريا. لقائمة الدول قم زيارة الرابط: www.ooredoo.om/Shahry
-                    </li>
-                    <li>تطبق رسوم إضافية على الاستخدام الإضافي خارج نطاق الباقة على البيانات والمكالمات والرسائل خلال الاستخدام المحلي وخلال التجوال وعلى الخدمات الاضافية الاخرى.
-                    </li>
-                    <li>إذا قررت الاشتراك في باقة مع قسيمة تخفيض للأجهزة الذكية، فسوف تلتزم بالباقة المحددة لمدة عامين وسيتم فرض رسوم انهاء مبكر (التخفيض والاقساط الغير مدفوعة).
-                    </li>
-                    <li>توافر الاجهزة الذكية يعتمد على المخزون لدى المورد الرئيسي وقد يختلف حسب الكمية المتاحة وتوزيعها حسب الافرع.
-                    </li>
-                    <li>يمكن لكل عميل الحصول على جهازين كحد اقصى بالاقساط وسيتم تطبيق الشروط والأحكام الخاصة بباقات شهري بشأن الموافقة على تقسيط الأجهزة بدون دفعة مقدمة.
-                    </li>
-                    <li>يمكنك ترحيل البيانات الرئيسية غير المستخدمة إلى الشهر التالي و لمرة واحدة ويجب استخدامها خلال ذلك الشهر وإلا ستنتهي صلاحيتها. وستكون أولوية الاستهلاك لرصيد بيانات فلكسي/المحلية ضمن باقة ذلك الشهر أولًا وعند انتهاؤها سيتم استهلاك البيانات المرحلة.
-                    </li>
-                    <li>للحصول على الشروط والأحكام الكاملة، راجع استمارة تفعيل الخدمة.
-                    </li>
-                    <li>للطلب تفضل بزيارة إحدى صالات Ooredoo.
-                    </li>
-                    <li>عرض لفترة محدودة وينتهي بتاريخ 31 ديسمبر 2026.
-                    </li>
-                  </ul>
-                </div>
-              </details>
-              <details class="oo-d">
-                <summary>قائمة الدول — سافر مع باقتك المحلية<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                </summary>
-                <div class="oo-b">
-                  <table class="oo-t oo-c">
-                    <thead>
-                      <tr>
-                        <th>البلد
-                        </th>
-                        <th>مزود الاتصالات
-                        </th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <th>ألبانيا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>جمهورية التشيك
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>غانا
-                        </th>
-                        <td>غانا للإتصالات
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>ألمانيا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>اليونان
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>المجر
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>إيرلندا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>إيطاليا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>نيوزيلندا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>البرتغال
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>رومانيا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>جنوب أفريقيا
-                        </th>
-                        <td>فوداكوم
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>تركيا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>هولندا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>المملكة المتحدة
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>الكونغو الديمقراطية
-                        </th>
-                        <td>فوداكوم
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>الإمارات العربية المتحدة
-                        </th>
-                        <td>اتصالات، دو
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>السعودية
-                        </th>
-                        <td>موبايلي، STC
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>البحرين
-                        </th>
-                        <td>البحرين، بتلكو stc
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>تايلاند
-                        </th>
-                        <td>True Move, AIS
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>العراق
-                        </th>
-                        <td>آسياسيل
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>الجزائر
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>الكويت
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>ميانمار
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>فلسطين
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>قطر
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>إندونيسيا
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>تونس
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>سلطنة عمان
-                        </th>
-                        <td>Ooredoo
-                        </td>
-                      </tr>
-                      <tr>
-                        <th>إسبانيا
-                        </th>
-                        <td>فودافون
-                        </td>
-                      </tr>
-                    </tbody>
-                  </table>
-                  <p class="oo-fn">تتوفر خدمة سافر مع باقتك المحلية في 31 دولة، قابلة للتغيير.
-                  </p>
-                </div>
-              </details>
-              <details class="oo-d">
-                <summary>نقاط مهمة لتفعيل العرض<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                </summary>
-                <div class="oo-b">
-                  <ul class="oo-ul">
-                    <li>الموظف يتحمل كافة المسؤولية لكل الأرقام ولا يتحمل وزارة الصحة أي مسؤولية أو تبعات.
-                    </li>
-                    <li>يتم تسجيل الأرقام تحت اسم الموظف المستفيد من هذا العرض مع إحتفاظ الموظف بملكية الأرقام الخاصة به.
-                    </li>
-                    <li>تصدر الفواتير بإسم الموظف مباشرة.
-                    </li>
-                    <li>يمكن للموظف الإطلاع على استخدام الباقة ودفع الفواتير عن طريق تطبيق Ooredoo.
-                    </li>
-                    <li>يحق للموظف تفعيل حتى 5 ارقام.
-                    </li>
-                  </ul>
-                </div>
-              </details>
-              <details class="oo-d">
-                <summary>المرفقات المطلوبة لتفعيل العرض<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                </summary>
-                <div class="oo-b">
-                  <ul class="oo-ul">
-                    <li>البطاقة الشخصية او بطاقة المقيم.
-                    </li>
-                    <li>ابراز مايثبت الانتساب لوزارة الصحة.
-                    </li>
-                    <li>زيارة اقرب صالة Ooredoo لديك.
-                    </li>
-                  </ul>
-                </div>
-              </details>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-    <div class="rd-view" id="view-links" hidden>
+    <div class="rd-view" id="view-offers-wd" hidden><div class="rd-bar "><div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#offers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span><small lang="en" dir="ltr">Back</small></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span><small lang="en" dir="ltr">Home</small></span></a><div class="rd-bar-title"><span>شاليهات WoooDy</span><span class="en" lang="en" dir="ltr">WoooDy Chalets</span></div></div></div><div class="rd-wrap"><div class="offers-list"><article class="offer">
+<div class="offer-head"><span class="offer-logo" aria-hidden="true">W</span><div><h3>شاليهات WoooDy – عرض خاص لموظفي وزارة الصحة<small lang="en" dir="ltr">WoooDy Chalets – Special offer for Ministry of Health staff</small></h3></div></div>
+<p class="offer-desc">إقامة راقية وسط أجواء طبيعية وخصوصية مميزة. الأسعار حصرية لموظفي وزارة الصحة.<span lang="en" dir="ltr">Premium stay in a natural setting with privacy. Prices exclusive to Ministry of Health staff.</span></p>
+<div class="of-sub">WoooDy 1 – جناح خاص للأزواج<small lang="en" dir="ltr">Private suite for couples</small></div>
+<p class="offer-desc">أجواء رومانسية وخصوصية كاملة، مع سرير مخاط بالزجاج بتأثير المطر ومسبح خاص.<span lang="en" dir="ltr">Romantic atmosphere and full privacy, glass-enclosed bed with rain effect and private pool.</span></p>
+<div class="of-trip"><span>السعر الأساسي 85 ر.ع · الخصم <bdi dir="ltr">41.18%</bdi><small lang="en" dir="ltr">Regular OMR 85 · Discount <bdi dir="ltr">41.18%</bdi></small></span><b>50 ر.ع</b></div>
+<div class="of-sub">WoooDy 2 – شاليه عائلي<small lang="en" dir="ltr">Family chalet</small></div>
+<p class="offer-desc">كوخان ريفيان بإقامة مريحة للعائلات الصغيرة، تسع لمبيت 6 أشخاص.<span lang="en" dir="ltr">Two rustic cabins for small families, sleeps 6.</span></p>
+<div class="of-trip"><span>السعر الأساسي 95 ر.ع · الخصم <bdi dir="ltr">36.84%</bdi><small lang="en" dir="ltr">Regular OMR 95 · Discount <bdi dir="ltr">36.84%</bdi></small></span><b>60 ر.ع</b></div>
+<div class="of-sub">WoooDy 3 – للتجمعات الكبيرة<small lang="en" dir="ltr">For large gatherings</small></div>
+<p class="offer-desc">مساحات واسعة وأجواء راقية، مناسبة للتجمعات الكبيرة والمناسبات الخاصة.<span lang="en" dir="ltr">Spacious, upscale setting for large gatherings and special occasions.</span></p>
+<div class="of-trip"><span>السعر الأساسي 160 ر.ع · الخصم <bdi dir="ltr">37.50%</bdi><small lang="en" dir="ltr">Regular OMR 160 · Discount <bdi dir="ltr">37.50%</bdi></small></span><b>100 ر.ع</b></div>
+<div class="of-sub">للتواصل والحجز<small lang="en" dir="ltr">Contact &amp; booking</small></div>
+<div class="of-tels"><a href="tel:91982333">91982333</a></div>
+<p class="offer-desc"><span lang="en" dir="ltr">Instagram: @wooody_chalete</span></p>
+</article></div></div></div><div class="rd-view" id="view-offers-sh" hidden><div class="rd-bar "><div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#offers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span><small lang="en" dir="ltr">Back</small></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span><small lang="en" dir="ltr">Home</small></span></a><div class="rd-bar-title"><span>مستشفى شفاء</span><span class="en" lang="en" dir="ltr">Shifa Hospital</span></div></div></div><div class="rd-wrap"><div class="offers-list"><article class="offer">
+<div class="offer-head"><span class="offer-logo" aria-hidden="true">ش</span><div><h3>مستشفى شفاء – عرض حصري لموظفي وزارة الصحة وعائلاتهم<small lang="en" dir="ltr">Shifa Hospital – Exclusive offer for Ministry of Health staff and their families</small></h3></div></div>
+<p class="offer-desc">يشمل العرض الموظفين وأفراد عائلاتهم (المعالين): الزوجة، الزوج، الأب والأم، البنات، الأبناء، الأجداد.<span lang="en" dir="ltr">Covers staff and their dependants: spouse, parents, daughters, sons, grandparents.</span></p>
+<div class="of-sub">رسوم الاستشارة<small lang="en" dir="ltr">Consultation fees</small></div>
+<div class="of-trip"><span>الطبيب العام<small lang="en" dir="ltr">General practitioner</small></span><b>5 ر.ع</b></div><div class="of-trip"><span>الأخصائي<small lang="en" dir="ltr">Specialist</small></span><b>8 ر.ع</b></div><div class="of-trip"><span>الاستشاري الدائم<small lang="en" dir="ltr">Permanent consultant</small></span><b>25 ر.ع</b></div><div class="of-trip"><span>الاستشاري الزائر<small lang="en" dir="ltr">Visiting consultant</small></span><b>30 ر.ع</b></div>
+<div class="of-sub">خصومات خاصة<small lang="en" dir="ltr">Special discounts</small></div>
+<div class="of-trip"><span>خدمات المختبر<small lang="en" dir="ltr">Laboratory services</small></span><b>خصم <bdi dir="ltr">10%</bdi></b></div><div class="of-trip"><span>العمليات الجراحية<small lang="en" dir="ltr">Surgical operations</small></span><b>خصم <bdi dir="ltr">15%</bdi></b></div><div class="of-trip"><span>خدمات الأشعة<small lang="en" dir="ltr">Radiology services</small></span><b>خصم <bdi dir="ltr">10%</bdi></b></div>
+<div class="of-sub">الولادة<small lang="en" dir="ltr">Delivery</small></div>
+<div class="of-trip"><span>الولادة الطبيعية<small lang="en" dir="ltr">Normal delivery</small></span><b>450 ر.ع</b></div><div class="of-trip"><span>الولادة القيصرية<small lang="en" dir="ltr">Caesarean delivery</small></span><b>650 ر.ع</b></div>
+<div class="of-sub">خدمة الإسعاف<small lang="en" dir="ltr">Ambulance</small></div>
+<div class="of-trip"><span>خصم على خدمة الإسعاف<small lang="en" dir="ltr">Discount on ambulance service</small></span><b>20%</b></div>
+<div class="of-sub">ملاحظات<small lang="en" dir="ltr">Notes</small></div>
+<ul class="of-ul"><li>لا تشمل الخصومات خدمات الاستشاريين الزائرين.<small lang="en" dir="ltr">Discounts do not apply to visiting consultants’ services.</small></li><li>تطبق الاستثناءات الخاصة وفقًا لسياسة المستشفى.<small lang="en" dir="ltr">Special exclusions apply per hospital policy.</small></li><li>تطبق الشروط والأحكام حسب الاتفاقية المعتمدة.<small lang="en" dir="ltr">Terms and conditions apply per the approved agreement.</small></li></ul>
+<div class="of-sub">للتواصل<small lang="en" dir="ltr">Contact</small></div>
+<div class="of-tels"><a href="tel:24003000">24003000</a><a href="tel:90660777">90660777<small>واتساب</small></a></div>
+<p class="offer-desc">مسقط – المعبيلة الجنوبية · <span lang="en" dir="ltr">www.shifahospital.com · @shifahospital</span></p>
+</article></div></div></div><div class="rd-view" id="view-links" hidden>
       <div class="rd-bar ">
         <div class="rd-bar-in"><a class="rd-back rd-btn-back" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span><span>رجوع</span><small lang="en" dir="ltr">Back</small></span></a><a class="rd-back rd-btn-home" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10M10 19.5v-5h4v5"/></svg><span><span>الرئيسية</span><small lang="en" dir="ltr">Home</small></span></a>
           <div class="rd-bar-title"><span>روابط تهمك</span><span class="en" lang="en" dir="ltr">Useful Links</span>
@@ -11607,7 +11162,7 @@
         </h3>
         <p class="lead">اختر العرض لاستعراض تفاصيله.<br><span lang="en" dir="ltr">Choose an offer to view its details.</span>
         </p>
-        <div class="off-list"><a class="off-item" href="#offers"><span class="off-logo" aria-hidden="true" style="background:#1b5e6b;font-size:20px">أ</span><span class="off-t"><b>عمرة رمضان – مناسك الحرمين (أثر)</b><small>4 ليالٍ في مكة · من 310 ر.ع</small><em>رمضان 1448هـ</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><a class="off-item" href="#offers"><span class="off-logo" aria-hidden="true" style="background:#1f2f6b;font-size:20px">م</span><span class="off-t"><b>رحلات رمضان – المكارم للحج والعمرة</b><small>رحلتان من 290 ر.ع</small><em>فبراير 2027</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><a class="off-item" href="#offers"><span class="off-logo" aria-hidden="true">O</span><span class="off-t"><b>عرض Ooredoo لموظفي وزارة الصحة</b><small>باقات «شهري» من 10 إلى 50 ريالاً عمانياً</small><em>ينتهي 31 ديسمبر 2026</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
+        <div class="off-list"><a class="off-item" href="#offers"><span class="off-logo" aria-hidden="true" style="background:#1b5e6b;font-size:20px">أ</span><span class="off-t"><b>عمرة رمضان – مناسك الحرمين (أثر)</b><small>4 ليالٍ في مكة · من 310 ر.ع</small><em>رمضان 1448هـ</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><a class="off-item" href="#offers"><span class="off-logo" aria-hidden="true" style="background:#1f2f6b;font-size:20px">م</span><span class="off-t"><b>رحلات رمضان – المكارم للحج والعمرة</b><small>رحلتان من 290 ر.ع</small><em>فبراير 2027</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
         </div>
         <div class="rd-dlg-actions"><button class="rd-btn" type="button" id="rdOffClose">إغلاق · Close</button>
         </div>
@@ -11890,8 +11445,8 @@
         var simple={
           news:'view-news',workshops:'view-workshops',dirdepts:'view-dd','hc-hours':'view-hours','hc-ibri':'view-hours','hc-yanqul':'view-hours','hc-dhank':'view-hours',
           pharm:'view-pharm','pharm-ibri':'view-pharm-ibri','pharm-yanqul':'view-pharm-yanqul','pharm-dhank':'view-pharm-dhank','leave-mat':'view-leave-mat',
-          'leave-kid':'view-leave-kid','leave-emg':'view-leave-emg','leave-haj':'view-leave-haj','leave-unp':'view-leave-unp','ws-pdcg':'view-ws-pdcg',cert:'view-cert',mission:'view-mission',services:'view-srv','ws-hrd':'view-ws-hrd',leave:'view-leave',offers:'view-offers','offers-ath':'view-offers-ath','offers-mak':'view-offers-mak','offers-oo':'view-offers-oo',links:'view-links',
-          whatsapp:'view-wa',brk:'view-brk'
+          'leave-kid':'view-leave-kid','leave-emg':'view-leave-emg','leave-haj':'view-leave-haj','leave-unp':'view-leave-unp','ws-pdcg':'view-ws-pdcg',cert:'view-cert',mission:'view-mission',services:'view-srv','ws-hrd':'view-ws-hrd',leave:'view-leave',offers:'view-offers','offers-ath':'view-offers-ath','offers-mak':'view-offers-mak','offers-wd':'view-offers-wd','offers-sh':'view-offers-sh',links:'view-links',
+          whatsapp:'view-wa',brk:'view-brk','cal-h':'view-cal','cal-w':'view-cal','cal-g':'view-cal'
         };
         var views=[].slice.call(document.querySelectorAll('.rd-view'));
         var dv=document.getElementById('view-directory'),inp=document.getElementById('searchInput');
@@ -12225,9 +11780,9 @@
               }, "kr": {
                 "n": "صيدلية الخير - هجيرمات", "t": "97344497", "l": "هجيرمات", "e": "Al Khair Pharmacy – Hajirmat", "le": "Hajirmat"
               }, "cs": {
-                "n": "صيدلية عملاء - سوق عبري", "t": "99722178", "l": "سوق عبري", "e": "Omalaa Pharmacy – Ibri Souq", "le": "Ibri Souq"
+                "n": "صيدلية عملاء - سوق عبري", "t": "78612130", "l": "سوق عبري", "e": "Omalaa Pharmacy – Ibri Souq", "le": "Ibri Souq"
               }, "cl": {
-                "n": "صيدلية عملاء - عبري", "t": "99722178", "l": "مدرسة أبو الدرداء", "e": "Omalaa Pharmacy – Ibri", "le": "Abu Al Darda School"
+                "n": "صيدلية عملاء - عبري", "t": "78526303", "l": "مدرسة أبو الدرداء", "e": "Omalaa Pharmacy – Ibri", "le": "Abu Al Darda School"
               }, "at": {
                 "n": "صيدلية عاتكة - عبري", "t": "95565052", "l": "عبري", "e": "Atika Pharmacy – Ibri", "le": "Ibri"
               }, "ae": {
@@ -12264,7 +11819,7 @@
               }, "wh": {
                 "n": "صيدلية واحة الشفاء - الدريز", "t": "25631175", "l": "دوار الدريز", "e": "Wahat Al Shifa Pharmacy – Al Dareez", "le": "Al Dareez Roundabout"
               }
-            }, "days": ["af", "ib", "kn", "as", "mm", "mn", "nm", "fp", "sm", "sa", "ut", "uh", "ud", "wh", "ar", "ap", "hj", "hs", "hd", "ms", "mk", "kh", "kr", "cs", "cl", "at", "ae", "am", "af", "ib", "kn"], "aft": ["ar", "ap", "hj", "hs", "hd", "ms", "mk", "kh", "kr", "cs", "cl", "at", "ae", "am", "af", "ib", "kn", "as", "mm", "mn", "nm", "fp", "sm", "sa", "ut", "uh", "ud", "wh", "ar", "ap", "hj"], "afrom": 13, "ato": 17, "atar": "من 1 ظهرًا إلى 5 عصرًا", "aten": "1 PM – 5 PM", "from": 21, "to": 33, "tar": "من 9 مساءً إلى 9 صباحًا", "ten": "9 PM – 9 AM"
+            }, "days": ["af", "ib", "kn", "as", "mn", "mm", "nm", "fp", "sm", "sa", "ut", "uh", "ud", "wh", "ar", "ap", "hj", "hs", "hd", "ms", "mk", "kh", "kr", "cs", "cl", "at", "ae", "am", "af", "ib", "kn"], "aft": ["ar", "ap", "hj", "hs", "hd", "ms", "mk", "kh", "kr", "cs", "cl", "at", "am", "ae", "af", "ib", "kn", "as", "mn", "mm", "nm", "fp", "sm", "sa", "ut", "uh", "ud", "wh", "ar", "ap", "hj"], "afrom": 13, "ato": 17, "atar": "من 1 ظهرًا إلى 5 عصرًا", "aten": "1 PM – 5 PM", "from": 21, "to": 33, "tar": "من 9 مساءً إلى 9 صباحًا", "ten": "9 PM – 9 AM"
           }, "yanqul": {
             "ph": {
               "b": {
@@ -12296,13 +11851,13 @@
           }
         };
         var WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
-        var MN='ديسمبر';
+        var MN='يناير';
         function nowM(){
           return Date.now()+4*3600*1000;
         }
         function shift(cfg,day){
           return {
-            s:Date.UTC(2026,11,day,cfg.from),e:Date.UTC(2026,11,day,cfg.to)
+            s:Date.UTC(2027,0,day,cfg.from),e:Date.UTC(2027,0,day,cfg.to)
           };
         }
         function esc(t){
@@ -12318,7 +11873,7 @@
           for(var i=0;i<cfg.days.length;i++){
             var d=i+1,sh=shift(cfg,d);
             if(cfg.aft){
-              var as=Date.UTC(2026,11,d,cfg.afrom),ae=Date.UTC(2026,11,d,cfg.ato);
+              var as=Date.UTC(2027,0,d,cfg.afrom),ae=Date.UTC(2027,0,d,cfg.ato);
               if(ae>n)out.push({d:d,sh:{s:as,e:ae},p:cfg.ph[cfg.aft[i]],aft:1});
             }
             if(sh.e>n){
@@ -12330,7 +11885,7 @@
           return out;
         }
         function dayLabel(d){
-          var w=new Date(Date.UTC(2026,11,d)).getUTCDay();
+          var w=new Date(Date.UTC(2027,0,d)).getUTCDay();
           return WD[w]+' '+d+' '+MN;
         }
         function card(k,it,first){
@@ -12339,12 +11894,12 @@
           if(on)badge='<span class="ph-badge">مناوبة الآن · On duty now</span>';
           else if(it.d===d0(n))badge=it.aft?'<span class="ph-badge soon">اليوم · Today</span>':'<span class="ph-badge soon">الليلة · Tonight</span>';
           else badge='<span class="ph-badge up">قادمة · Upcoming</span>';
-          var WE=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],wi=new Date(Date.UTC(2026,11,it.d)).getUTCDay();
-          return '<div class="ph-item'+(first?' first':'')+'"><div class="ph-when">'+badge+'<span>'+dayLabel(it.d)+'</span><span class="ph-en" lang="en" dir="ltr">'+WE[wi]+', '+it.d+' Dec</span></div><div class="ph-row"><b class="ph-name">'+esc(it.p.n)+'</b><span class="ph-en ph-ename" lang="en" dir="ltr">'+it.p.e+'</span></div><div class="ph-row"><span class="ph-loc">📍 '+esc(it.p.l)+'</span><span class="ph-en" lang="en" dir="ltr">'+esc(it.p.le)+'</span></div><div class="ph-row ph-hr"><span>🕘 '+(cfg.aft?(it.aft?'بعد الظهر · ':'مسائية · '):'')+(it.aft?cfg.atar:cfg.tar)+'</span><span class="ph-en" lang="en" dir="ltr">'+(cfg.aft?(it.aft?'Afternoon · ':'Night · '):'')+(it.aft?cfg.aten:cfg.ten)+'</span></div><a class="ph-call" href="tel:'+it.p.t+'">'+'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v3c0 2-2 3-4 2C9 19 5 15 3 7 2 5 3 3 5 3h3Z"/></svg>'+'<span dir="ltr">'+it.p.t+'</span></a></div>';
+          var WE=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],wi=new Date(Date.UTC(2027,0,it.d)).getUTCDay();
+          return '<div class="ph-item'+(first?' first':'')+'"><div class="ph-when">'+badge+'<span>'+dayLabel(it.d)+'</span><span class="ph-en" lang="en" dir="ltr">'+WE[wi]+', '+it.d+' Jan</span></div><div class="ph-row"><b class="ph-name">'+esc(it.p.n)+'</b><span class="ph-en ph-ename" lang="en" dir="ltr">'+it.p.e+'</span></div><div class="ph-row"><span class="ph-loc">📍 '+esc(it.p.l)+'</span><span class="ph-en" lang="en" dir="ltr">'+esc(it.p.le)+'</span></div><div class="ph-row ph-hr"><span>🕘 '+(cfg.aft?(it.aft?'بعد الظهر · ':'مسائية · '):'')+(it.aft?cfg.atar:cfg.tar)+'</span><span class="ph-en" lang="en" dir="ltr">'+(cfg.aft?(it.aft?'Afternoon · ':'Night · '):'')+(it.aft?cfg.aten:cfg.ten)+'</span></div><a class="ph-call" href="tel:'+it.p.t+'">'+'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v3c0 2-2 3-4 2C9 19 5 15 3 7 2 5 3 3 5 3h3Z"/></svg>'+'<span dir="ltr">'+it.p.t+'</span></a></div>';
         }
         function d0(n){
           var t=new Date(n),v=t.getUTCFullYear()*100+t.getUTCMonth();
-          return v===202611?t.getUTCDate():(v<202611?0:99);
+          return v===202700?t.getUTCDate():(v<202700?0:99);
         }
         function render(){
           ['ibri','yanqul','dhank'].forEach(function(k){
@@ -13508,6 +13063,50 @@ var t=d.parentNode;t.addEventListener('click',hide);})();</script>
   cards.forEach(function(c){c.addEventListener('click',function(){open(c.getAttribute('data-g'));});});
   document.getElementById('ocBack').addEventListener('click',toHub);
   window.addEventListener('hashchange',function(){if(location.hash==='#dept-oc'){q.value='';filt();toHub();}});
+})();
+</script>
+<div id="rdMenuBg"></div>
+<div id="rdMenu" role="menu" aria-label="القائمة">
+  <a href="#cal-h" role="menuitem" style="--c:#1f7a4d;--w:#e2f4ea"><i aria-hidden="true">🗓️</i><span>الإجازات الرسمية<small lang="en" dir="ltr">Official Holidays 2027</small></span></a>
+  <a href="#cal-w" role="menuitem" style="--c:#2b6cb0;--w:#e3effd"><i aria-hidden="true">🌍</i><span>الأيام الصحية العالمية<small lang="en" dir="ltr">World Health Days</small></span></a>
+  <a href="#cal-g" role="menuitem" style="--c:#b7791f;--w:#fdf0d5"><i aria-hidden="true">🩺</i><span>الأيام الصحية المحلية والخليجية<small lang="en" dir="ltr">Local &amp; Gulf Health Days</small></span></a>
+</div>
+
+<script>
+/* قائمة الـ3 شرطات + التقويم الصحي 2027 */
+(function(){
+  var D=[{"t": "h", "s": "01-13", "e": "", "ar": "الإسراء والمعراج 1448هـ", "en": "Isra & Mi'raj", "n": ""}, {"t": "h", "s": "01-14", "e": "", "ar": "يوم تولي السلطان مقاليد الحكم", "en": "Accession Day", "n": ""}, {"t": "g", "s": "01-15", "e": "", "ar": "اليوم الخليجي للطفل", "en": "Gulf Children's Day", "n": ""}, {"t": "g", "s": "02-01", "e": "02-07", "ar": "الأسبوع الخليجي للتوعية بالسرطان", "en": "Gulf Cancer Awareness Week", "n": ""}, {"t": "w", "s": "02-04", "e": "", "ar": "اليوم العالمي للسرطان", "en": "World Cancer Day", "n": ""}, {"t": "w", "s": "03-03", "e": "", "ar": "اليوم العالمي للسمع", "en": "World Hearing Day", "n": ""}, {"t": "h", "s": "03-08", "e": "03-12", "ar": "إجازة عيد الفطر", "en": "Eid Al-Fitr Holiday", "n": "من الاثنين إلى الجمعة — تتغير حسب رؤية الهلال"}, {"t": "w", "s": "03-11", "e": "", "ar": "اليوم العالمي للكلى", "en": "World Kidney Day", "n": ""}, {"t": "g", "s": "03-13", "e": "", "ar": "اليوم الخليجي للتمريض", "en": "Gulf Nursing Day", "n": ""}, {"t": "w", "s": "03-20", "e": "", "ar": "اليوم العالمي لصحة الفم والأسنان", "en": "World Oral Health Day", "n": ""}, {"t": "w", "s": "03-21", "e": "", "ar": "اليوم العالمي لمتلازمة داون", "en": "World Down Syndrome Day", "n": ""}, {"t": "w", "s": "03-24", "e": "", "ar": "اليوم العالمي للسل", "en": "World TB Day", "n": ""}, {"t": "g", "s": "03-25", "e": "03-31", "ar": "الأسبوع الخليجي لصحة الفم والأسنان", "en": "Gulf Oral Health Week", "n": ""}, {"t": "w", "s": "04-02", "e": "", "ar": "اليوم العالمي للتوعية بالتوحد", "en": "World Autism Awareness Day", "n": ""}, {"t": "w", "s": "04-07", "e": "", "ar": "اليوم العالمي للصحة", "en": "World Health Day", "n": ""}, {"t": "w", "s": "05-04", "e": "", "ar": "اليوم العالمي للربو", "en": "World Asthma Day", "n": ""}, {"t": "w", "s": "05-05", "e": "", "ar": "اليوم العالمي لنظافة اليدين", "en": "World Hand Hygiene Day", "n": ""}, {"t": "w", "s": "05-12", "e": "", "ar": "اليوم العالمي للتمريض", "en": "International Nurses Day", "n": ""}, {"t": "h", "s": "05-16", "e": "05-19", "ar": "إجازة عيد الأضحى", "en": "Eid Al-Adha Holiday", "n": "من الأحد إلى الأربعاء — تتغير حسب رؤية الهلال"}, {"t": "w", "s": "05-17", "e": "", "ar": "اليوم العالمي لارتفاع ضغط الدم", "en": "World Hypertension Day", "n": ""}, {"t": "w", "s": "05-31", "e": "", "ar": "اليوم العالمي للامتناع عن التبغ", "en": "World No Tobacco Day", "n": ""}, {"t": "h", "s": "06-06", "e": "", "ar": "رأس السنة الهجرية 1449هـ", "en": "Islamic New Year", "n": "الأحد"}, {"t": "w", "s": "06-14", "e": "", "ar": "اليوم العالمي للتبرع بالدم", "en": "World Blood Donor Day", "n": ""}, {"t": "w", "s": "07-28", "e": "", "ar": "اليوم العالمي لالتهاب الكبد", "en": "World Hepatitis Day", "n": ""}, {"t": "w", "s": "08-01", "e": "08-07", "ar": "الأسبوع العالمي للرضاعة الطبيعية", "en": "World Breastfeeding Week", "n": ""}, {"t": "h", "s": "08-15", "e": "", "ar": "المولد النبوي الشريف", "en": "Prophet's Birthday", "n": "الأحد"}, {"t": "w", "s": "09-11", "e": "", "ar": "اليوم العالمي للإسعافات الأولية", "en": "World First Aid Day", "n": ""}, {"t": "w", "s": "09-17", "e": "", "ar": "اليوم العالمي لسلامة المرضى", "en": "World Patient Safety Day", "n": ""}, {"t": "w", "s": "09-21", "e": "", "ar": "اليوم العالمي للزهايمر", "en": "World Alzheimer's Day", "n": ""}, {"t": "w", "s": "09-29", "e": "", "ar": "اليوم العالمي للقلب", "en": "World Heart Day", "n": ""}, {"t": "w", "s": "10-01", "e": "10-31", "ar": "شهر التوعية بسرطان الثدي", "en": "Breast Cancer Awareness Month", "n": ""}, {"t": "w", "s": "10-10", "e": "", "ar": "اليوم العالمي للصحة النفسية", "en": "World Mental Health Day", "n": ""}, {"t": "w", "s": "10-14", "e": "", "ar": "اليوم العالمي للبصر", "en": "World Sight Day", "n": ""}, {"t": "w", "s": "10-15", "e": "", "ar": "اليوم العالمي لغسل اليدين", "en": "Global Handwashing Day", "n": ""}, {"t": "l", "s": "10-17", "e": "", "ar": "يوم المرأة العُمانية", "en": "Omani Women's Day", "n": ""}, {"t": "w", "s": "10-20", "e": "", "ar": "اليوم العالمي لهشاشة العظام", "en": "World Osteoporosis Day", "n": ""}, {"t": "g", "s": "11-08", "e": "11-14", "ar": "الأسبوع الخليجي للسكري", "en": "Gulf Diabetes Week", "n": "التاريخ حسب جدول 2026 وقد يتغير"}, {"t": "w", "s": "11-14", "e": "", "ar": "اليوم العالمي للسكري", "en": "World Diabetes Day", "n": ""}, {"t": "w", "s": "11-18", "e": "11-24", "ar": "الأسبوع العالمي للتوعية بمقاومة مضادات الميكروبات", "en": "World AMR Awareness Week", "n": ""}, {"t": "h", "s": "11-24", "e": "11-25", "ar": "اليوم الوطني المجيد", "en": "National Day", "n": "الأربعاء والخميس"}, {"t": "w", "s": "12-01", "e": "", "ar": "اليوم العالمي للإيدز", "en": "World AIDS Day", "n": ""}, {"t": "w", "s": "12-12", "e": "", "ar": "اليوم الدولي للتغطية الصحية الشاملة", "en": "Universal Health Coverage Day", "n": ""}, {"t": "h", "s": "12-26", "e": "", "ar": "الإسراء والمعراج 1449هـ", "en": "Isra & Mi'raj", "n": "الأحد"}],M=["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],W=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],ME=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var K={h:['#1f7a4d','#e2f4ea','إجازة'],w:['#2b6cb0','#e3effd','عالمي'],g:['#b7791f','#fdf0d5','خليجي'],l:['#7b3fa0','#f0e6f7','محلي']};
+  var P={'cal-h':{f:['h'],t:'الإجازات الرسمية 2027',e:'Official Holidays 2027',lead:'الإجازات الوطنية والدينية لعام 2027 كما أقرها مجلس الوزراء.',src:'الإجازات الدينية تتبع رؤية الهلال وقد تتغير تواريخها.'},
+         'cal-w':{f:['w'],t:'الأيام الصحية العالمية 2027',e:'World Health Days 2027',lead:'أهم الأيام والأسابيع الصحية العالمية لعام 2027.',src:'المصدر: تقاويم الأيام الصحية لمنظمة الصحة العالمية والمجلس الصحي لدول الخليج. قد تتغير تواريخ بعضها.'},
+         'cal-g':{f:['g','l'],t:'الأيام الصحية المحلية والخليجية',e:'Local & Gulf Health Days 2027',lead:'الأيام والأسابيع الصحية الخليجية والمحلية لعام 2027.',src:'المصدر: قائمة الأيام الصحية للمجلس الصحي لدول الخليج. قد تتغير تواريخ بعضها.'}};
+  var box=document.getElementById('calList');
+  function wd(m,d){return W[new Date(Date.UTC(2027,m-1,d)).getUTCDay()];}
+  function render(key){
+    var p=P[key];if(!p||!box)return;
+    document.getElementById('calT').textContent=p.t;document.getElementById('calTe').textContent=p.e;
+    document.getElementById('calLead').textContent=p.lead;document.getElementById('calSrc').textContent=p.src;
+    var h='',cur=0;
+    D.forEach(function(x){
+      if(p.f.indexOf(x.t)<0)return;
+      var s=x.s.split('-'),m=+s[0],d=+s[1];
+      if(m!==cur){cur=m;h+='<div class="cal-m">'+M[m-1]+'<small>'+ME[m-1]+' 2027</small></div>';}
+      var day=''+d,sub=wd(m,d);
+      if(x.e){var e=x.e.split('-');day=d+'–'+(+e[1]);sub=wd(m,d)+' – '+wd(+e[0],+e[1]);}
+      var k=K[x.t];
+      h+='<div class="cal-i" style="--c:'+k[0]+';--w:'+k[1]+'"><div class="cal-d"><b>'+day+'</b><span>'+sub+'</span></div><div class="cal-t"><b>'+x.ar+'</b><small lang="en" dir="ltr">'+x.en+'</small>'+(x.n?'<em>'+x.n+'</em>':'')+'</div><span class="cal-k">'+k[2]+'</span></div>';
+    });
+    box.innerHTML=h;
+  }
+  function route(){var h=(location.hash||'').replace('#','');if(P[h]){render(h);window.scrollTo(0,0);}}
+  window.addEventListener('hashchange',route);route();
+  var btn=document.getElementById('rdMenuBtn'),menu=document.getElementById('rdMenu'),bg=document.getElementById('rdMenuBg');
+  function set(o){menu.classList.toggle('on',o);bg.classList.toggle('on',o);btn.setAttribute('aria-expanded',o?'true':'false');}
+  btn.addEventListener('click',function(e){e.stopPropagation();set(!menu.classList.contains('on'));});
+  bg.addEventListener('click',function(){set(false);});
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  window.addEventListener('hashchange',function(){set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
 })();
 </script>
 <script>
